@@ -1,0 +1,21 @@
+:root {
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --background-color: rgba(39, 46, 55, 1);
+  --placeholder-light: rgba(255, 255, 255 ,1)
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #7f8997;
+  min-height: 100vh;
+}
